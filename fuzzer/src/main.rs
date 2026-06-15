@@ -108,7 +108,7 @@ fn fuzzing_thread(
         if let Some(mut inp) = inp {
             //If subprocess died restart forkserver
             if process_input(&mut state, &mut inp, &config, &global_state).is_err() {
-                let args = vec![];
+                let args = config.arguments.clone();
                 let fuzzer = Fuzzer::new(
                     path_to_bin_target.clone(),
                     args,
@@ -132,7 +132,7 @@ fn fuzzing_thread(
             for _ in 0..config.number_of_generate_inputs {
                 //If subprocess dies restart forkserver
                 if state.generate_random("START").is_err() {
-                    let args = vec![];
+                    let args = config.arguments.clone();
                     let fuzzer = Fuzzer::new(
                         path_to_bin_target.clone(),
                         args,

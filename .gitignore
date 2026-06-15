@@ -13,6 +13,14 @@ docs/attribution_baseline_15m.txt
 /target
 /corpus
 /cve_builds
+fuzzer_output/
+sqlite_src/
+sqlite_src_330/
+sqlite-amalgamation-*.zip
+sqlite_harness_*
+harness/mysql/
+harness/postgres/
+harness/afl/sqlite_harness_3.32.3
 .gitnexus
 .claude/
 CLAUDE.md
